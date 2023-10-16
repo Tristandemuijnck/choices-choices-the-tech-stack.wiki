@@ -28,3 +28,7 @@ Ook wordt er binnen Astro gebruik gemaakt van "Islands". Astro maakt standaard e
 
 ## Team expertise
 Naast scalability wordt er ook rekening gehouden met de expertise van teamgenoten. Astro lijkt erg veel op SvelteKit wat het leren van Astro makkelijker maakt en aangezien mijn teamgenoten ervaring hebben met SvelteKit is dit geen al te grote stap. 
+
+Ook zijn er meer dan [14.000 GitHub repositories](https://github.com/search?q=astro+language%3AAstro&type=repositories&l=Astro) waar Astro wordt gebruikt, wat aantoont dat er genoeg developers bezig zijn met Astro en er dus genoeg voorbeelden beschikbaar zijn.
+
+Wat betreft Directus is er [duidelijke documentatie](https://docs.directus.io/getting-started/quickstart.html) aanwezig voor developers. Op het eerste gezicht lijkt Directus niet veel te verschillen met de al gebruikte CMS Hygraph. Ook dit zal dus niet een al te grote stap zijn voor mijn teamgenoten.
