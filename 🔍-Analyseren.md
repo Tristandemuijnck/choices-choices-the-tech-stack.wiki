@@ -24,4 +24,7 @@ Door het gebruiken van Astro en Directus is de scalability hoog. Op dit moment i
 
 Astro maakt het mogelijk om met verschillende frontend frameworks te werken. Zo kun je onder andere gebruik maken van Svelte, React of Vue binnen hetzelfde project. Dit zorgt ervoor dat toekomstige developers van dit project verder kunnen werken aan het project met hun frontend framework naar keuze.
 
-Ook wordt er binnen Astro gebruik gemaakt van "Islands". 
+Ook wordt er binnen Astro gebruik gemaakt van "Islands". Astro maakt standaard elke website zonder client-side JavaScript. Het toevoegen van een UI element waar client side JavaScript voor nodig is zou er normaal voor zorgen dat de page een single-page application wordt. Dit zorgt ervoor dat het grootste deel van de page puur html en css blijft en enkel de "Islands" JavaScript gebruiken. Op deze manier behoudt je de snelheid van de website.
+
+## Team expertise
+Naast scalability wordt er ook rekening gehouden met de expertise van teamgenoten. Astro lijkt erg veel op SvelteKit wat het leren van Astro makkelijker maakt en aangezien mijn teamgenoten ervaring hebben met SvelteKit is dit geen al te grote stap. 
