@@ -1,3 +1,3 @@
 Framework: Astro
 <br>
-Headless CMS: Ghost
+Headless CMS: Directus
