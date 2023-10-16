@@ -1,3 +1,3 @@
 Framework: Astro
 <br>
-Headless CMS: Sanity / Strapi
+Headless CMS: Ghost
