@@ -1,3 +1,3 @@
-Framework: React - Next.js
+Framework: Astro
 <br>
 Headless CMS: Sanity
