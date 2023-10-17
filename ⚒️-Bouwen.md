@@ -6,3 +6,5 @@ Ik ben begonnen met het opzetten van de CMS Directus. Ik volg hierbij de [Quicks
 
 ### Docker
 Bij deze hosting heb ik ook Docker nodig. Docker zorgt ervoor dat er lokaal een container wordt aangemaakt. Een container is een proces dat wordt wijsgemaakt dat het in een virtuele omgeving zit. Deze container bevat een virtueel bestandssysteem met enkel de bestanden die benodigd zijn voor het proces. Hier kunnen onder andere code, dependencies en configs in staan. Een groot voordeel van Docker is het kunnen gebruiken van dezelfde Docker container op verschillende computers. Dit maakt het makkelijk om applicaties te verplaatsen naar verschillende omgevingen, bijvoorbeeld van een ontwikkelomgeving naar de productieomgeving.
+
+<img src="https://github.com/Tristandemuijnck/choices-choices-the-tech-stack/assets/43402897/123fd2ab-63c4-46ef-8e01-9be96923ee25" width=500>
