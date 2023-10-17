@@ -18,5 +18,14 @@ Ik heb besloten om de designs niet aan te passen, omdat daar geen reden voor is.
 | Login formulier |
 
 
+## Data model
+De volgende afbeelding is een schets van de te maken data models. 
+
+| <img src="https://github.com/Tristandemuijnck/choices-choices-the-tech-stack/assets/43402897/3312dc42-93c4-4125-a922-d859d6851309" height="500"> |
+| :-: |
+| Data model cmd |
+
+
+
 
 
