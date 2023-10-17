@@ -22,7 +22,7 @@ Het aanmaken van een nieuwe model is erg makkelijk en ook de velden toevoegen is
 |:-:|:-:|
 | Field specific opties | Placeholder customisation |
 
-Naast de gewone fields kan je ook gemakkelijk kiezen voor verschillende relational types; Many to Many, One to Many, Many to One en One to One met een trucje.
+Naast de gewone fields kan je ook gemakkelijk kiezen voor verschillende relational types; Many to Many, One to Many, Many to One en One to One met [een trucje](https://docs.directus.io/app/data-model/relationships.html#one-to-one-o2o).
 
 | <img src="https://github.com/Tristandemuijnck/choices-choices-the-tech-stack/assets/43402897/e1557520-01f7-4829-b91c-ddc77b8ad15a" width=500> | <img src="https://github.com/Tristandemuijnck/choices-choices-the-tech-stack/assets/43402897/d59fa930-e73b-4a3a-8431-94450cc013a5" width=500> |
 |:-:|:-:|
