@@ -28,6 +28,13 @@ Naast de gewone fields kan je ook gemakkelijk kiezen voor verschillende relation
 |:-:|:-:|
 | Field relational opties | Relation reference field kiezen |
 
+## Astro
+Het opzetten van Astro is soepel verlopen. Ik heb hierbij de [documentatie van Astro](https://docs.astro.build/en/getting-started/#start-your-first-project) gevolgd. 
+
+```javascript
+npm create astro@latest
+```
+
 
 
 
