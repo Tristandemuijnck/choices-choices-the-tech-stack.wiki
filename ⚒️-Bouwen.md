@@ -53,6 +53,14 @@ Het opzetten van Astro is soepel verlopen. Ik heb hierbij de [documentatie van A
 npm create astro@latest
 ```
 
+Vervolgens heb ik gekeken naar de basics van Astro, zoals de projectstructuur, components, pages en layouts. Met al deze opgedane kennis ben ik vervolgens aan de slag gegaan in de code editor.
+
+# Globals
+In de codebase begin ik met het instellen van globale variabelen en CSS. Ook stel ik reset classes en fonts in. 
+
+
+ 
+
 
 
 
