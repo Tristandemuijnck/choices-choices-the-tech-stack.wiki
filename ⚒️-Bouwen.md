@@ -7,7 +7,7 @@ Voor de bouwfase heb ik een checklist gemaakt om overzicht te krijgen in de volg
   - [x] Data models
   - [x] Astro setup
 - [x] Global Css, Reset classes etc...
-- [ ] Layout page
+- [x] Layout page
 - [ ] Api connectie opzetten
 - [ ] Login page
 - [ ] Werkvormen lijst
@@ -134,7 +134,31 @@ a {
 ```
 
 # Layout page
+De layout page bevat alle components die op elke page voorkomen, zoals de header en footer.
 
+```html
+---
+import '../styles/global.css'
+import Header from '../components/Header.svelte'
+import Footer from '../components/Footer.svelte'
+---
+<html lang="nl">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro</title>
+	</head>
+	<body>
+        <Header />
+		<slot />
+        <Footer />
+	</body>
+</html>
+```
+
+De page content van alle child components die gebruik maken van de layout komt in het `<slot/>` element te staan.
 
  
 
