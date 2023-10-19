@@ -1,15 +1,33 @@
+# Checklist
+Voor de bouwfase heb ik een checklist gemaakt om overzicht te krijgen in de volgorde waarin onderdelen gemaakt gaan worden.
+
+- [ ] Project Setup
+  - [ ] CMS Directus setup
+  - [ ] Docker
+  - [ ] Data models
+  - [ ] Astro setup
+- [ ] Global Css, Reset classes etc...
+- [ ] Layout page
+- [ ] Api connectie opzetten
+- [ ] Login page
+- [ ] Werkvormen lijst
+- [ ] Werkvormen detailpage
+- [ ] Werkvorm uploaden
+- [ ] Zoeken werkvormen
+- [ ] Sorteren werkvormen
+
 # Setup
 De bouwfase begint met het opzetten van de benodigde codebase en tools.
 
-## Directus
+## CMS Directus setup
 Ik ben begonnen met het opzetten van de CMS Directus. Ik volg hierbij de [Quickstart Guide](https://docs.directus.io/getting-started/quickstart.html) die te vinden is op de website van Directus. Ik heb hierbij gekozen voor de "Self-Hosted Installation optie", omdat de cloud hosting van Directus zelf een betaalde optie is. 
 
-### Docker
+## Docker
 Bij deze hosting heb ik ook Docker nodig. Docker zorgt ervoor dat er lokaal een container wordt aangemaakt. Een container is een proces dat wordt wijsgemaakt dat het in een virtuele omgeving zit. Deze container bevat een virtueel bestandssysteem met enkel de bestanden die benodigd zijn voor het proces. Hier kunnen onder andere code, dependencies en configs in staan. Een groot voordeel van Docker is het kunnen gebruiken van dezelfde Docker container op verschillende computers. Dit maakt het makkelijk om applicaties te verplaatsen naar verschillende omgevingen, bijvoorbeeld van een ontwikkelomgeving naar de productieomgeving.
 
 <img src="https://github.com/Tristandemuijnck/choices-choices-the-tech-stack/assets/43402897/123fd2ab-63c4-46ef-8e01-9be96923ee25" width=500>
 
-### Directuse data model
+## Directuse data model
 Nu de docker container is opgezet en de Directus CMS lokaal beschikbaar is kan ik aan de slag met het opzetten van de juiste data models. Ik gebruik hierbij het data model dat ik heb geschetst tijdens de [ontwerpfase](https://github.com/Tristandemuijnck/choices-choices-the-tech-stack/wiki/%E2%9C%8F%EF%B8%8F-Ontwerpen#data-model).
 
 Het aanmaken van een nieuwe model is erg makkelijk en ook de velden toevoegen is goed te doen. Daarnaast zijn er verschillende opties beschikbaar per veld, zoals zorgen dat het veld uniek, required, readonly of hidden is. Ook kun je placeholders toevoegen om hints achter te laten voor de gebruiker die content toe moet voegen.
@@ -28,7 +46,7 @@ Naast de gewone fields kan je ook gemakkelijk kiezen voor verschillende relation
 |:-:|:-:|
 | Field relational opties | Relation reference field kiezen |
 
-## Astro
+## Astro setup
 Het opzetten van Astro is soepel verlopen. Ik heb hierbij de [documentatie van Astro](https://docs.astro.build/en/getting-started/#start-your-first-project) gevolgd. 
 
 ```javascript
