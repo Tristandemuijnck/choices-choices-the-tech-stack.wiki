@@ -6,7 +6,7 @@ Voor de bouwfase heb ik een checklist gemaakt om overzicht te krijgen in de volg
   - [x] Docker
   - [x] Data models
   - [x] Astro setup
-- [ ] Global Css, Reset classes etc...
+- [x] Global Css, Reset classes etc...
 - [ ] Layout page
 - [ ] Api connectie opzetten
 - [ ] Login page
@@ -132,6 +132,8 @@ a {
 	color: var(--color-white);
 }
 ```
+
+# Layout page
 
 
  
