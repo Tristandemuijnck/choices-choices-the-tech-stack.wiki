@@ -1,11 +1,11 @@
 # Checklist
 Voor de bouwfase heb ik een checklist gemaakt om overzicht te krijgen in de volgorde waarin onderdelen gemaakt gaan worden.
 
-- [ ] Project Setup
-  - [ ] CMS Directus setup
-  - [ ] Docker
-  - [ ] Data models
-  - [ ] Astro setup
+- [x] Project Setup
+  - [x] CMS Directus setup
+  - [x] Docker
+  - [x] Data models
+  - [x] Astro setup
 - [ ] Global Css, Reset classes etc...
 - [ ] Layout page
 - [ ] Api connectie opzetten
