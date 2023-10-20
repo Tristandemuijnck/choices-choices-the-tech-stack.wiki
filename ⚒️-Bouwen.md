@@ -160,8 +160,39 @@ import Footer from '../components/Footer.svelte'
 
 De page content van alle child components die gebruik maken van de layout komt in het `<slot/>` element te staan.
 
- 
+# API connectie opzetten
+Nu de basis voor de website staat, kan ik aan de slag met het opzetten van de connectie met Directus CMS. Hier maak ik gebruik van de fetch api om data op te halen bij de CMS. 
 
+```javascript
+// index.astro
+const werkvormReq = await fetch('http://localhost:8055/items/Werkvorm')
+const data = await werkvormReq.json()
+```
+
+Vervolgens geef ik de data uit de fetch door aan het svelte component waar ik gebruik ga maken van de opgehaalde data.
+
+```html
+// index.astro
+<WerkvormList werkvormData={data}/>
+```
+
+Nu kan ik in het svelte component gebruik maken van het data object met alle werkvormen. Hier kan ik vervolgens een each loop gebruiken om elke werkvorm apart weer te geven.
+
+```html
+// WerkvormList.svelte
+<script>
+    export let werkvormData
+</script>
+
+<ul>
+    {#each werkvormData.data as werkvorm}
+    <li>
+        <h3>{werkvorm.id}</h3>
+        <h3>{werkvorm.Titel}</h3>
+    </li>
+    {/each}
+</ul>
+```
 
 
 
