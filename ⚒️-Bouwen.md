@@ -8,7 +8,7 @@ Voor de bouwfase heb ik een checklist gemaakt om overzicht te krijgen in de volg
   - [x] Astro setup
 - [x] Global Css, Reset classes etc...
 - [x] Layout page
-- [ ] Api connectie opzetten
+- [x] Api connectie opzetten
 - [ ] Login page
 - [ ] Werkvormen lijst
 - [ ] Werkvormen detailpage
