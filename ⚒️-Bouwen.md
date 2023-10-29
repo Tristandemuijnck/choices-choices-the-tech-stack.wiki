@@ -27,7 +27,7 @@ Bij deze hosting heb ik ook Docker nodig. Docker zorgt ervoor dat er lokaal een 
 
 <img src="https://github.com/Tristandemuijnck/choices-choices-the-tech-stack/assets/43402897/123fd2ab-63c4-46ef-8e01-9be96923ee25" width=500>
 
-## Directuse data model
+## Directus data model
 Nu de docker container is opgezet en de Directus CMS lokaal beschikbaar is kan ik aan de slag met het opzetten van de juiste data models. Ik gebruik hierbij het data model dat ik heb geschetst tijdens de [ontwerpfase](https://github.com/Tristandemuijnck/choices-choices-the-tech-stack/wiki/%E2%9C%8F%EF%B8%8F-Ontwerpen#data-model).
 
 Het aanmaken van een nieuwe model is erg makkelijk en ook de velden toevoegen is goed te doen. Daarnaast zijn er verschillende opties beschikbaar per veld, zoals zorgen dat het veld uniek, required, readonly of hidden is. Ook kun je placeholders toevoegen om hints achter te laten voor de gebruiker die content toe moet voegen.
