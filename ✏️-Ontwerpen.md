@@ -25,6 +25,14 @@ De volgende afbeelding is een schets van de te maken data models.
 | :-: |
 | Data model cmd |
 
+## Login process
+De volgende afbeelding bevat het verschil in login process tussen Sveltekit en Astro/Svelte.
+
+<img src="https://github.com/Tristandemuijnck/choices-choices-the-tech-stack/assets/43402897/6901900a-7c24-435c-9498-b1b6326d6dc9" width=500>
+
+Het belangrijkste verschil is dat Astro geen sessions heeft zoals SvelteKit deze heeft. In het geval van Astro wordt daarom gebruik gemaakt van cookies. In plaats van een hook die constant checked of een session active is, maak ik gebruik van de `onRequest()` functie binnen Astro. Iedere keer dat er een page wordt geladen wordt er gechecked of de cookies set zijn.
+
+
 
 
 
