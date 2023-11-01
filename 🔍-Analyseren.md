@@ -32,3 +32,23 @@ Naast scalability wordt er ook rekening gehouden met de expertise van teamgenote
 Ook zijn er meer dan [14.000 GitHub repositories](https://github.com/search?q=astro+language%3AAstro&type=repositories&l=Astro) waar Astro wordt gebruikt, wat aantoont dat er genoeg developers bezig zijn met Astro en er dus genoeg voorbeelden beschikbaar zijn.
 
 Wat betreft Directus is er [duidelijke documentatie](https://docs.directus.io/getting-started/quickstart.html) aanwezig voor developers. Op het eerste gezicht lijkt Directus niet veel te verschillen met de al gebruikte CMS Hygraph. Ook dit zal dus niet een al te grote stap zijn voor mijn teamgenoten.
+
+## User Experience
+De website zal gebruikt worden door docenten van de studie CMD aan de HvA. Hierbij wordt gebruik gemaakt van laptops/pc die verbonden zijn met een tv/smartboard. Tijdens het gebruiken van de website is er snel internet beschikbaar in de vorm van wifi van de HvA. Daarnaast zal de website weinig tot geen 3d animaties bevatten; Zal de frontend weinig tot geen JS rekenkracht vereisen; En is een constante verbinding vereist voor het ophalen van materiaal bij een werkvorm. 
+
+## Developer Experience
+
+### Functies
+De developer experience van de tech stack mist een belangrijke functie. Namelijk het inloggen met behulp van magic links. Waar ik dit in SvelteKit kan doen met de +hooks.server.js file en bijbehorende form actions, is dit mij in Astro niet gelukt. Dit zal verder onderzoek vereisen om mogelijk voor elkaar te krijgen.
+
+### Betrouwbaarheid
+Met 1495 releases kan ik zeggen dat er met regelmaat bugfixes worden toegepast en gereleased. Ook zijn er 622 contributors aanwezig op de [officiele github repository van Astro](https://github.com/withastro/astro). 
+
+### Gemak
+Astro heeft een uitgebreide documentatie klaar staan voor developers. Hierin zijn de basics te vinden, maar ook meer geavanceerde functies. Wat betreft community is het nog niet groot genoeg om alles te kunnen vinden. Zo heb ik geen werkend voorbeeld kunnen vinden voor het maken van de magic link login.
+
+### Helderheid
+Astro is erg helder als het aankomt op bug fixes. Bij elke foutmelding staat er een knopje om de regels waar de bug zich bevindt te openen in de code editor. Dit maakt het erg makkelijk om direct naar de bug te kunnen kijken. Ook is de interface van Astro overzichtelijk en begrijpelijk. Dit komt mede omdat er gebruik kan worden gemaakt van een taal naar keuze bij het maken van custom components. Deze kunnen dus is Svelte, React, Vue etc.
+
+## Content Management Experience
+Het content management gedeelte van deze tech stack is WYSIWYG. De interface is erg duidelijk, ook voor gebruikers die niet tech-savvy zijn. Verder lijkt Directus erg op Hygraph. (In mijn geval heeft de eindgebruiker al ervaring met Hygraph). 
